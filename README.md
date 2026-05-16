@@ -5,7 +5,6 @@ This project implements crowd detection and counting using the YOLOv8 object det
 
 The system detects people in uploaded images and estimates crowd size using computer vision techniques.
 
----
 
 ## Features
 - Person detection using YOLOv8
@@ -14,7 +13,6 @@ The system detects people in uploaded images and estimates crowd size using comp
 - Confidence filtering
 - Result visualization
 
----
 
 ## Tech Stack
 - Python
@@ -23,7 +21,6 @@ The system detects people in uploaded images and estimates crowd size using comp
 - Matplotlib
 - NumPy
 
----
 
 ## Project Structure
 
@@ -41,15 +38,12 @@ yolov8-crowd-detection/
 └── .gitignore
 ```
 
----
 
 ## Installation
 
 ```bash
 pip install -r requirements.txt
 ```
-
----
 
 ## Run Project
 
@@ -59,7 +53,6 @@ Open the notebook and execute all cells.
 jupyter notebook
 ```
 
----
 
 ## Model Used
 
@@ -69,15 +62,12 @@ from ultralytics import YOLO
 model = YOLO("yolov8n.pt")
 ```
 
----
 
 ## Future Improvements
 - Video crowd detection
 - Live webcam integration
 - Real-time analytics
 - Crowd density estimation
-
----
 
 ## Author
 Bhavana  
